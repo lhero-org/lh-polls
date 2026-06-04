@@ -1,0 +1,22 @@
+.lh-poll { max-width: 560px; }
+.lh-poll__title { margin-bottom: 1em; }
+.lh-poll__options { list-style: none; margin: 0 0 1em; padding: 0; }
+.lh-poll__option { margin-bottom: 0.75em; }
+.lh-poll__label { display: block; margin-bottom: 0.25em; cursor: pointer; }
+.lh-poll__input { margin-right: 0.4em; }
+.lh-poll__bar-wrap { background: #e5e7eb; border-radius: 4px; height: 8px; overflow: hidden; margin-bottom: 0.2em; }
+.lh-poll__bar { background: var(--wp--preset--color--primary, #2271b1); height: 100%; transition: width 0.4s ease; }
+.lh-poll__option--voted .lh-poll__bar { background: var(--wp--preset--color--vivid-green-cyan, #00a32a); }
+.lh-poll__count { font-size: 0.8em; color: #6b7280; }
+.lh-poll__comment-wrap { margin-bottom: 0.75em; }
+.lh-poll__comment-label { display: block; font-size: 0.875em; margin-bottom: 0.25em; }
+.lh-poll__comment { width: 100%; box-sizing: border-box; resize: vertical; }
+.lh-poll__submit { margin-bottom: 0.75em; }
+.lh-poll__total, .lh-poll__notice, .lh-poll__closed-notice { font-size: 0.875em; color: #6b7280; margin-top: 0.5em; }
+.lh-poll__message { font-size: 0.875em; padding: 0.4em 0.6em; border-radius: 4px; }
+.lh-poll__message[data-type="success"] { background: #f0fdf4; color: #166534; }
+.lh-poll__message[data-type="error"] { background: #fef2f2; color: #991b1b; }
+
+.lh-poll__edit-link { font-size: 0.8em; margin-top: 0.5em; }
+.lh-poll__edit-link a { color: #646970; text-decoration: none; }
+.lh-poll__edit-link a:hover { text-decoration: underline; }
